@@ -8,12 +8,12 @@ import java.util.Random;
 
 public class CommentGenerator implements Generate {
 
-    public static final String PATH_PHRASES = "files/phrases.txt";
+    public String PATH_PHRASES = "files/phrases.txt";
 
-    public static final String SEPARATOR = System.lineSeparator();
+    public String SEPARATOR = System.lineSeparator();
     private static final List<Comment> COMMENTS = new ArrayList<>();
-    public static final Integer COUNT = 50;
-    private static List<String> phrases;
+    public final int COUNT = 50;
+    private List<String> phrases;
     private final UserGenerator userGenerator;
     private final Random random;
 
