@@ -14,7 +14,7 @@ public class UserGenerator implements Generate {
     public final String PATH_PATRONS = "files/patr.txt";
 
     public final String SEPARATOR = " ";
-    public final int NEW_USERS = 1000;
+    public final int NEW_USERS = 50;
 
     public List<String> names;
     public List<String> surnames;
@@ -31,9 +31,13 @@ public class UserGenerator implements Generate {
     public void generate() {
         USERS.clear();
         for (int i = 0; i < NEW_USERS; i++) {
-            var name = surnames.get(random.nextInt(surnames.size())) + SEPARATOR
-                    + names.get(random.nextInt(names.size())) + SEPARATOR
-                    + patrons.get(random.nextInt(patrons.size()));
+            String name = new StringBuilder()
+                    .append(surnames.get(random.nextInt(surnames.size())))
+                    .append(SEPARATOR)
+                    .append(names.get(random.nextInt(names.size())))
+                    .append(SEPARATOR)
+                    .append(patrons.get(random.nextInt(patrons.size())))
+                    .toString();
             var user = new User();
             user.setName(name);
             USERS.add(user);
