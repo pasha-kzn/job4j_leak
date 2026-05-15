@@ -11,7 +11,7 @@ public class CommentGenerator implements Generate {
     public String PATH_PHRASES = "files/phrases.txt";
 
     public String SEPARATOR = System.lineSeparator();
-    private static final List<Comment> COMMENTS = new ArrayList<>();
+    private final List<Comment> COMMENTS = new ArrayList<>();
     public final int COUNT = 50;
     private List<String> phrases;
     private final UserGenerator userGenerator;
@@ -31,7 +31,7 @@ public class CommentGenerator implements Generate {
         }
     }
 
-    public static List<Comment> getComments() {
+    public List<Comment> getComments() {
         return COMMENTS;
     }
 
